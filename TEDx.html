@@ -1,0 +1,1881 @@
+
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+    <meta name="description" content="Book Manish Jain for your next speaking event. Award-winning career counselor, founder of Skymount Job, and TEDx speaker with 19+ years experience helping 10,000+ students build tech careers.">
+    <meta name="theme-color" content="#ffffff">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="robots" content="">
+
+    <!-- Alpine.js - Load first -->
+    <script defer src="https://cdnjs.cloudflare.com/ajax/libs/alpinejs/3.13.3/cdn.min.js"></script>
+
+    <!-- Font Links -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <title>Manish Jain</title>
+    <!-- SEO Description -->
+    <meta name="description" content="Book Manish Jain for your next speaking event. Award-winning career counselor, founder of Skymount Job, and TEDx speaker with 19+ years experience helping 10,000+ students build tech careers.">
+
+    <!-- Performance optimization: Preload critical resources -->
+    <link rel="preload" href="https://cdn.tailwindcss.com" as="script">
+
+    <!-- Core CSS and Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script defer src="https://cdnjs.cloudflare.com/ajax/libs/apexcharts/3.45.1/apexcharts.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Project-specific styles -->
+    <style>
+        /* Base styles */
+        :root {
+            --primary-color: #1E40AF;
+            --secondary-color: #6B7280;
+            --accent-color: ;
+        }
+
+        /* Strict no-scrollbar rules */
+        * {
+            -ms-overflow-style: none !important;
+            scrollbar-width: none !important;
+        }
+
+        *::-webkit-scrollbar {
+            display: none !important;
+        }
+
+        /* Typography */
+        h1, h2, h3, h4, h5, h6, body {
+            font-family: Inter, system-ui, sans-serif;
+        }
+
+        /* Interactive elements */
+        .interactive-element {
+            transition: all 0.3s ease;
+        }
+
+        .interactive-element:hover {
+            transform: translateY(-2px);
+        }
+
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+            height: 8px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: #f1f1f1;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: #888;
+            border-radius: 4px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: #555;
+        }
+
+        /* Animations */
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        .fade-in {
+            animation: fadeIn 0.5s ease-in-out;
+        }
+
+        /* FIXES FOR MOBILE OVERFLOW */
+        html, body {
+            overflow-x: hidden;
+            max-width: 100%;
+        }
+        
+        /* Ensure images are constrained */
+        img {
+            max-width: 100%;
+            height: auto;
+        }
+        
+        /* Fix for horizontal scroll sections */
+        .mobile-scroll-container {
+            overflow-x: auto;
+            -webkit-overflow-scrolling: touch;
+            scrollbar-width: none;
+            padding-bottom: 15px;
+            margin-left: -1rem;
+            margin-right: -1rem;
+            padding-left: 1rem;
+            padding-right: 1rem;
+        }
+        
+        .mobile-scroll-container::-webkit-scrollbar {
+            display: none;
+        }
+        
+        .mobile-scroll-content {
+            display: flex;
+            flex-wrap: nowrap;
+            gap: 1rem;
+            padding-bottom: 10px;
+        }
+        
+        .mobile-scroll-item {
+            flex: 0 0 auto;
+            width: 85vw;
+            max-width: 300px;
+        }
+        
+        @media (min-width: 768px) {
+            .mobile-scroll-container {
+                overflow-x: visible;
+                margin-left: 0;
+                margin-right: 0;
+                padding-left: 0;
+                padding-right: 0;
+            }
+            
+            .mobile-scroll-content {
+                display: grid;
+                grid-template-columns: repeat(2, 1fr);
+                gap: 1.5rem;
+                flex-wrap: wrap;
+                padding-bottom: 0;
+            }
+            
+            @media (min-width: 1024px) {
+                .mobile-scroll-content {
+                    grid-template-columns: repeat(4, 1fr);
+                }
+            }
+            
+            .mobile-scroll-item {
+                width: 100%;
+                max-width: none;
+            }
+        }
+        
+        /* Gallery grid fix */
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 1.5rem;
+        }
+        
+        @media (max-width: 767px) {
+            .gallery-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+
+    <!-- Dynamic Meta Tags -->
+    <meta name="description" content="">
+    <meta name="keywords" content="">
+    <meta name="robots" content="">
+    <meta property="og:title" content="">
+    <meta property="og:description" content="">
+    <meta property="og:image" content="">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:site_name" content="Manish Jain - Public Speaker">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="">
+
+    <!-- Header Scripts -->
+    <script id="header-scripts">
+        // This script tag will be replaced with actual scripts.head content
+        if (window.scripts && window.scripts.head) {
+            document.getElementById('header-scripts').outerHTML = window.scripts.head;
+        }
+    </script>
+
+    <!-- Project Configuration -->
+    <script>
+        window.projectConfig = {
+            name: 'Manish Jain - Public Speaker',
+            type: '',
+            settings: {
+                colors: {
+                    primary: '#1E40AF',
+                    secondary: '#6B7280',
+                    accent: ''
+                },
+                fonts: {
+                    primary: 'Inter',
+                    secondary: 'Inter'
+                }
+            }
+        };
+    </script>
+    <style>
+        [data-section-id] {
+            display: none;
+        }
+
+        [data-section-id]:first-child {
+            display: block;
+        }
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+
+<body class="antialiased text-gray-800 min-h-screen flex flex-col overflow-x-hidden">
+    <!-- Skip to main content link for accessibility -->
+    <a href="#main-content" class="sr-only focus:not-sr-only focus:absolute focus:top-0 focus:left-0 focus:z-50 focus:p-4 focus:bg-white focus:text-black">
+         Skip to main content
+    </a>
+
+    <!-- Main content area -->
+    <main id="main-content" class="flex-1 relative h-full">
+        <div id="RolloutPageContent">
+            <div id="root">
+                <header id="header" class="bg-white shadow-sm border-b border-gray-200 sticky top-0 z-50">
+                    <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8" id="el-x4cvb6td">
+                        <div class="flex justify-between items-center h-16" id="el-7a23cacb">
+                            <!-- Logo -->
+                            <div class="flex-shrink-0" id="el-uxvm6v8m">
+                                <span class="font-Inter text-xl font-bold text-gray-900" id="el-s83cvsmn">Manish Jain</span>
+                            </div>
+
+                            <!-- Desktop Navigation -->
+                            <div class="hidden md:flex space-x-8" id="el-4ydp6qre">
+                                <nav class="flex items-center space-x-4" id="el-eg0n8gx7">
+                                    <a href="#about" class="text-gray-600 hover:text-gray-900 px-3 py-2 text-sm font-medium" id="el-8mafempc">About</a>
+                                    <a href="#speaking" class="text-gray-600 hover:text-gray-900 px-3 py-2 text-sm font-medium" id="el-ireq1ewa">Speaking</a>
+                                    <a href="#awards" class="text-gray-600 hover:text-gray-900 px-3 py-2 text-sm font-medium" id="el-1t77g298" data-nav="#awards">Awards</a>
+                                    <a href="#tedx" class="text-gray-600 hover:text-gray-900 px-3 py-2 text-sm font-medium" id="el-5lpdknxr">TEDx</a>
+                                    <a href="#contact" class="text-gray-600 hover:text-gray-900 px-3 py-2 text-sm font-medium" id="el-bav7fb3d">Contact</a>
+                                </nav>
+                            </div>
+
+                            <!-- Mobile menu button -->
+                            <div class="md:hidden" id="el-hpnzawj7">
+                                <button id="mobile-menu-button" type="button" class="text-gray-700 hover:text-blue-700 focus:outline-none focus:text-blue-700 transition-colors duration-300" aria-label="Toggle mobile menu" aria-expanded="false">
+                                    <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" id="el-84gifbvy">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" id="el-qyez46o3"></path>
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Mobile Navigation -->
+                        <div id="mobile-menu" class="md:hidden hidden absolute top-16 left-0 w-full bg-white border-t border-gray-200 pt-4 pb-4 z-50 shadow-lg">
+                            <div class="flex flex-col space-y-3 px-4">
+                                <nav class="flex flex-col space-y-2">
+                                    <a href="#about" class="text-gray-600 hover:text-gray-900 px-3 py-2 text-sm font-medium">About</a>
+                                    <a href="#speaking" class="text-gray-600 hover:text-gray-900 px-3 py-2 text-sm font-medium">Speaking</a>
+                                    <a href="#awards" class="text-gray-600 hover:text-gray-900 px-3 py-2 text-sm font-medium">Awards</a>
+                                    <a href="#tedx" class="text-gray-600 hover:text-gray-900 px-3 py-2 text-sm font-medium">TEDx</a>
+                                    <a href="#contact" class="text-gray-600 hover:text-gray-900 px-3 py-2 text-sm font-medium">Contact</a>
+                                </nav>
+                            </div>
+                        </div>
+                    </nav>
+
+                    <script>
+                        // Mobile menu toggle functionality
+                        document.addEventListener('DOMContentLoaded', function() {
+                            const mobileMenuButton = document.getElementById('mobile-menu-button');
+                            const mobileMenu = document.getElementById('mobile-menu');
+
+                            if (mobileMenuButton && mobileMenu) {
+                                mobileMenuButton.addEventListener('click', function() {
+                                    const isExpanded = mobileMenuButton.getAttribute('aria-expanded') === 'true';
+
+                                    // Toggle menu visibility
+                                    mobileMenu.classList.toggle('hidden');
+
+                                    // Update aria-expanded attribute
+                                    mobileMenuButton.setAttribute('aria-expanded', !isExpanded);
+
+                                    // Update button icon
+                                    const svg = mobileMenuButton.querySelector('svg path');
+                                    if (svg) {
+                                        if (isExpanded) {
+                                            svg.setAttribute('d', 'M4 6h16M4 12h16M4 18h16');
+                                        } else {
+                                            svg.setAttribute('d', 'M6 18L18 6M6 6l12 12');
+                                        }
+                                    }
+                                });
+
+                                // Close mobile menu when clicking on a link
+                                const mobileLinks = mobileMenu.querySelectorAll('a');
+                                mobileLinks.forEach(link => {
+                                    link.addEventListener('click', function() {
+                                        mobileMenu.classList.add('hidden');
+                                        mobileMenuButton.setAttribute('aria-expanded', 'false');
+                                        const svg = mobileMenuButton.querySelector('svg path');
+                                        if (svg) {
+                                            svg.setAttribute('d', 'M4 6h16M4 12h16M4 18h16');
+                                        }
+                                    });
+                                });
+                            }
+                        });
+                    </script>
+                </header>
+            </div>
+
+
+            <div id="root">
+                <section id="hero" class="min-h-screen bg-gradient-to-br from-blue-900 via-blue-800 to-blue-700 relative overflow-hidden">
+                    <!-- Animated background elements -->
+                    <div class="absolute inset-0 opacity-10" id="el-4i0kef0b">
+                        <div class="absolute top-20 left-10 w-32 h-32 bg-white rounded-full animate-pulse" id="el-mchkhoug"></div>
+                        <div class="absolute top-40 right-20 w-24 h-24 bg-white rounded-full animate-bounce" id="el-5aan2y79"></div>
+                        <div class="absolute bottom-32 left-1/4 w-16 h-16 bg-white rounded-full animate-ping" id="el-a7y388qp"></div>
+                        <div class="absolute bottom-20 right-1/3 w-20 h-20 bg-white rounded-full animate-pulse" id="el-3ot0mand"></div>
+                    </div>
+
+                    <div class="container mx-auto px-4 sm:px-6 lg:px-8 min-h-screen flex items-center" id="el-2cb6w355">
+                        <div class="grid lg:grid-cols-2 gap-12 items-center w-full" id="el-fkui31vt">
+                            <!-- Content -->
+                            <div class="text-white space-y-8 lg:order-1" id="el-mng9qs2s">
+                                <div class="space-y-4" id="el-e4uj4qio">
+                                    <h1 class="font-Inter text-5xl sm:text-6xl lg:text-7xl font-bold leading-tight" id="el-gvgla5q6">
+                                        Manish Jain 
+                                    </h1>
+                                    <p class="font-Inter text-xl sm:text-2xl text-blue-100 font-medium" id="el-yi3ke33p">
+                                        Edupreneur | Career Coach | Founder – Skymount Jobs
+                                    </p>
+                                    <p class="font-Inter text-lg sm:text-xl text-blue-200 max-w-2xl" id="el-e3od2dfw">
+                                        Shaping Career with Vocational Skills & Employability since 2006
+                                    </p>
+                                </div>
+
+                                <!-- CTA Buttons -->
+                                <div class="flex flex-col sm:flex-row gap-4" id="el-m5szl1bb">
+                                    <a href="#tedx-video" class="font-Inter bg-red-600 hover:bg-red-700 text-white px-8 py-4 rounded-lg font-semibold transition-all duration-300 transform hover:scale-105 hover:shadow-lg flex flex-col items-center justify-center text-center w-full sm:w-auto">
+                                        <span class="block w-full text-center">
+                                            <span class="text-2xl align-middle mr-2">🎤</span>
+                                            Watch My TEDx Pitch
+                                        </span>
+                                    </a>
+                                    <a href="#contact" class="font-Inter bg-white hover:bg-gray-100 text-blue-900 px-8 py-4 rounded-lg font-semibold transition-all duration-300 transform hover:scale-105 hover:shadow-lg border border-white flex items-center justify-center" id="el-9zb7mgir">
+                                        📩 Invite Me to Speak
+                                    </a>
+                                </div>
+
+                                <!-- Stats -->
+                                <div class="grid grid-cols-2 sm:grid-cols-3 gap-6 pt-8" id="el-fmvsryxr">
+                                    <div class="text-center" id="el-2a8t2bp0">
+                                        <div class="font-Inter text-3xl font-bold text-white" id="el-8vky6x0p">19+</div>
+                                        <div class="font-Inter text-blue-200 text-sm" id="el-dut26j04">Years Experience</div>
+                                    </div>
+                                    <div class="text-center" id="el-mm61outz">
+                                        <div class="font-Inter text-3xl font-bold text-white" id="el-r3eh6b85">10,000+</div>
+                                        <div class="font-Inter text-blue-200 text-sm" id="el-lcfg10dg">Students Guided</div>
+                                    </div>
+                                    <div class="text-center col-span-2 sm:col-span-1" id="el-ljbta3a9">
+                                        <div class="font-Inter text-3xl font-bold text-white" id="el-cutis837">TEDx</div>
+                                        <div class="font-Inter text-blue-200 text-sm" id="el-eatto53o">Speaker Nominee</div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Profile Image -->
+                            <div class="lg:order-2 flex justify-center lg:justify-end" id="el-oxibmjyp">
+                                <div class="relative" id="el-zwlxvm06">
+                                    <div class="absolute inset-0 bg-gradient-to-r from-blue-400 to-blue-600 rounded-full blur-2xl opacity-30 animate-pulse" id="el-gmn6wdgs"></div>
+                                    <img src="https://coachmanish.com/wp-content/uploads/2025/06/Website-Landing-Page-pic.jpg"
+                                        alt="Manish Jain - Professional Speaker and Career Counselor" class="relative w-80 h-80 sm:w-96 sm:h-96 lg:w-[500px] lg:h-[500px] object-cover rounded-full border-4 border-white shadow-2xl active-edit-image" loading="eager"
+                                        id="el-3jtdy178">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+
+            <div id="root">
+                <section id="about" class="py-20 bg-gray-50">
+                    <div class="container mx-auto px-4 sm:px-6 lg:px-8" id="el-bimpti7d">
+                        <div class="grid lg:grid-cols-2 gap-12 items-center" id="el-2t7asyg0">
+                            <!-- Profile Image -->
+                            <div class="lg:order-1" id="el-ema1pfx7">
+                                <div class="relative" id="el-mz5q90e3">
+                                    <img src="https://coachmanish.com/wp-content/uploads/2025/06/Website-About-Sec-Pic.jpg"
+                                        alt="Manish Jain - Career Counselor and Public Speaker" class="w-full max-w-md mx-auto rounded-2xl shadow-lg" loading="lazy" id="el-4f1x9j6s">
+                                    <div class="absolute -bottom-6 -right-6 bg-blue-600 text-white p-4 rounded-xl shadow-lg" id="el-qkgkhhm4">
+                                        <div class="font-Inter text-2xl font-bold" id="el-y6nd4yar">19+</div>
+                                        <div class="font-Inter text-sm" id="el-yfee7mze">Years</div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Content -->
+                            <div class="lg:order-2 space-y-8" id="el-reocen26">
+                                <div id="el-n5sd33au">
+                                    <h2 class="font-Inter text-4xl font-bold text-gray-900 mb-6" id="el-z2lcoxlu">About</h2>
+                                    <p class="font-Inter text-lg text-gray-700 leading-relaxed" id="el-9f9xnnbp">
+                                        Manish Jain, is a passionate educationist and entrepreneur based in Hubli. He holds a B.Com and an MBA from SDM-IMD, Mysore. After a brief stint in the corporate world, he followed his true calling and founded Skymount in 2006.
+                                    </p>
+                                    <br>
+                                    <p class="font-Inter text-lg text-gray-700 leading-relaxed" id="el-9f9xnnbp">Over the past 18 years, Skymount has trained and placed over 10,000 students through industry-relevant courses in CAD Design, Animation, Interior Design, Graphic Design, Accounting, and more.</p>
+                                    <br>
+                                    <p class="font-Inter text-lg text-gray-700 leading-relaxed" id="el-9f9xnnbp">To support local businesses, he also launched Skymount Jobs, which provides skilled manpower solutions across industries.</p>
+                                    <br>
+                                    <p class="font-Inter text-lg text-gray-700 leading-relaxed" id="el-9f9xnnbp">Manish is a technology enthusiast who enjoys exploring the latest digital tools, creating YouTube content, and playing tennis. He is supported by his wife Komal, and is a proud father to two children – Saanvi age 13 yrs and Shaashvat age 8 yrs.</p>
+                                </div>
+
+                                <!-- Timeline -->
+                                <div class="space-y-6" id="el-xavxznut">
+                                    <h3 class="font-Inter text-2xl font-semibold text-gray-900" id="el-rnopi916">Key Milestones</h3>
+                                    <div class="space-y-4" id="el-fy898j27">
+                                        <div class="flex items-center space-x-4 p-4 bg-white rounded-lg border border-gray-200" id="el-u4ome2tc">
+                                            <div class="bg-blue-100 text-blue-600 w-12 h-12 rounded-full flex items-center justify-center font-Inter font-bold" id="el-0tl1z05l">
+                                                06
+                                            </div>
+                                            <div id="el-xu4oehm1">
+                                                <div class="font-Inter font-semibold text-gray-900" id="el-jamo2227">2006 – Founded Skymount Training Centre</div>
+                                                <div class="font-Inter text-gray-600 text-sm" id="el-nnyh3enf">Beginning of the journey</div>
+                                            </div>
+                                        </div>
+
+                                        <div class="flex items-center space-x-4 p-4 bg-white rounded-lg border border-gray-200" id="el-7yaiaufv">
+                                            <div class="bg-green-100 text-green-600 w-12 h-12 rounded-full flex items-center justify-center font-Inter font-bold" id="el-8rcktkm0">
+                                                12
+                                            </div>
+                                            <div id="el-rc1sotex">
+                                                <div class="font-Inter font-semibold text-gray-900" id="el-imxzmrkc">2012 – Founded Skymount Jobs</div>
+                                                <div class="font-Inter text-gray-600 text-sm" id="el-jkjx85is">To Help Local Business's With Manpower And Create Local Jobs</div>
+                                            </div>
+                                        </div>
+
+                                        <div class="flex items-center space-x-4 p-4 bg-white rounded-lg border border-gray-200" id="el-rsrzmf1n">
+                                            <div class="bg-purple-100 text-purple-600 w-12 h-12 rounded-full flex items-center justify-center font-Inter font-bold" id="el-vzl68tk7">
+                                                20
+                                            </div>
+                                            <div id="el-o55h6anq">
+                                                <div class="font-Inter font-semibold text-gray-900" id="el-74st9ndc">2020 – Manish Jain's Centre for Career Development</div>
+                                                <div class="font-Inter text-gray-600 text-sm" id="el-i9noc3zq">Guiding students to make better career decisions</div>
+                                            </div>
+                                        </div>
+
+                                        <div class="flex items-center space-x-4 p-4 bg-white rounded-lg border border-gray-200" id="el-rsrzmf1n">
+                                            <div class="bg-purple-100 text-purple-600 w-12 h-12 rounded-full flex items-center justify-center font-Inter font-bold" id="el-vzl68tk7">
+                                                25
+                                            </div>
+                                            <div id="el-o55h6anq">
+                                                <div class="font-Inter font-semibold text-gray-900" id="el-74st9ndc">2025 – Guided 10,000+ students</div>
+                                                <div class="font-Inter text-gray-600 text-sm" id="el-i9noc3zq">Major milestone achieved</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+            
+            <!-- Speaking Section: Horizontal Scroll on Mobile, Grid on Desktop -->
+            <div id="root">
+                <section id="speaking" class="py-12 bg-white">
+                    <div class="container mx-auto px-4 sm:px-6 lg:px-8" id="el-9cxfdfo2">
+                        <div class="text-center mb-6" id="el-c02u256s"></div>
+                        <h2 class="font-Inter text-4xl font-bold text-gray-900 mb-2 text-center" id="el-ux11wm0m" style="margin-top:-32px;">Speaking</h2>
+                        <p class="font-Inter text-xl text-gray-600 max-w-3xl mx-auto" id="el-1v9mtvm0">
+                            <span class="block text-center">
+                                Inspiring audiences across India with insights on career guidance
+                            </span>
+                        </p>
+                        <div class="mt-4"></div>
+                    </div>
+
+                    <!-- Speaking Cards: Horizontal scroll on mobile, grid on desktop -->
+                    <div class="mobile-scroll-container">
+                        <div class="mobile-scroll-content">
+                             <!-- Card 1 -->
+                            <div class="mobile-scroll-item bg-white rounded-xl border-4 border-blue-700 border-solid overflow-hidden hover:shadow-lg hover:-translate-y-2 transition-all duration-300">
+                                <div class="relative">
+                                    <img src="https://coachmanish.com/wp-content/uploads/2025/09/sanskar-scaled-e1756796100672.jpeg"
+                                        alt="Career Guidance Workshop" class="w-full h-48 object-cover" loading="lazy">
+                                </div>
+                                <div class="p-6">
+                                    <h3 class="font-Inter text-xl font-bold text-gray-900 mb-2">Decode Your Career</h3>
+                                    <p class="font-Inter text-gray-600 mb-3">Career Guidance Session</p>
+                                    <p class="font-Inter text-sm text-gray-500 mb-4">100+ students & parents</p>
+                                    <div class="flex items-center justify-between">
+                                        <span class="font-Inter text-sm text-blue-600 font-semibold"></span>
+                                        <span class="text-white text-xs">▶</span> 
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Card 1.1 -->
+                            <div class="mobile-scroll-item bg-white rounded-xl border-4 border-blue-700 border-solid overflow-hidden hover:shadow-lg hover:-translate-y-2 transition-all duration-300">
+                                <div class="relative">
+                                    <img src="https://coachmanish.com/wp-content/uploads/2025/06/WhatsApp-Image-2024-06-10-at-4.54.02-PM.jpeg"
+                                        alt="Career Guidance Workshop" class="w-full h-48 object-cover" loading="lazy">
+                                </div>
+                                <div class="p-6">
+                                    <h3 class="font-Inter text-xl font-bold text-gray-900 mb-2">Design Career Roadmap</h3>
+                                    <p class="font-Inter text-gray-600 mb-3">School of Architecture</p>
+                                    <p class="font-Inter text-sm text-gray-500 mb-4">100+ Aspiring Architects</p>
+                                    <div class="flex items-center justify-between">
+                                        <span class="font-Inter text-sm text-blue-600 font-semibold"></span>
+                                        <span class="text-white text-xs">▶</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Card 2 -->
+                            <div class="mobile-scroll-item bg-white rounded-xl border-4 border-blue-700 border-solid overflow-hidden hover:shadow-lg hover:-translate-y-2 transition-all duration-300">
+                                <div class="relative">
+                                    <img src="https://coachmanish.com/wp-content/uploads/2025/07/WhatsApp-Image-2025-06-30-at-5.34.38-PM.jpeg"
+                                        alt="Student Motivation Session" class="w-full h-48 object-cover" loading="lazy">
+                                </div>
+                                <div class="p-6">
+                                    <h3 class="font-Inter text-xl font-bold text-gray-900 mb-2">Kannada Vaishya Samaj</h3>
+                                    <p class="font-Inter text-gray-600 mb-3">Careers Beyond JEE/NEET </p>
+                                    <p class="font-Inter text-sm text-gray-500 mb-4">150+ college students</p>
+                                    <div class="flex items-center justify-between">
+                                        <span class="font-Inter text-sm text-blue-600 font-semibold"></span>
+                                        <span class="text-white text-xs">▶</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Card 2.2 -->
+                            <div class="mobile-scroll-item bg-white rounded-xl border-4 border-blue-700 border-solid overflow-hidden hover:shadow-lg hover:-translate-y-2 transition-all duration-300">
+                                <div class="relative">
+                                    <img src="https://coachmanish.com/wp-content/uploads/2025/06/WhatsApp-Image-2024-06-10-at-4.51.45-PM.jpeg"
+                                        alt="Student Motivation Session" class="w-full h-48 object-cover" loading="lazy">
+                                </div>
+                                <div class="p-6">
+                                    <h3 class="font-Inter text-xl font-bold text-gray-900 mb-2">Exploring Careers In Arts</h3>
+                                    <p class="font-Inter text-gray-600 mb-3">Careers </p>
+                                    <p class="font-Inter text-sm text-gray-500 mb-4">150+ college students</p>
+                                    <div class="flex items-center justify-between">
+                                        <span class="font-Inter text-sm text-blue-600 font-semibold"></span>
+                                        <span class="text-white text-xs">▶</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Card 3 -->
+                            <div class="mobile-scroll-item bg-white rounded-xl border-4 border-blue-700 border-solid overflow-hidden hover:shadow-lg hover:-translate-y-2 transition-all duration-300">
+                                <div class="relative">
+                                    <img src="https://coachmanish.com/wp-content/uploads/2025/06/WhatsApp-Image-2025-06-09-at-17.40.25_852ebbac.jpg"
+                                        alt="Industry Leadership Talk" class="w-full h-48 object-cover" loading="lazy">
+                                </div>
+                                <div class="p-6">
+                                    <h3 class="font-Inter text-xl font-bold text-gray-900 mb-2">AI Guided Retail Mastery </h3>
+                                    <p class="font-Inter text-gray-600 mb-3">Karnataka Chamber Of Commerce</p>
+                                    <p class="font-Inter text-sm text-gray-500 mb-4">100+ entrepreneurs</p>
+                                    <div class="flex items-center justify-between">
+                                        <span class="font-Inter text-sm text-blue-600 font-semibold"></span>
+                                        <span class="text-white text-xs">▶</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Card 4 -->
+                            <div class="mobile-scroll-item bg-white rounded-xl border-4 border-blue-700 border-solid overflow-hidden hover:shadow-lg hover:-translate-y-2 transition-all duration-300">
+                                <div class="relative">
+                                    <img src="https://coachmanish.com/wp-content/uploads/2025/06/2022-04-28.jpg"
+                                        alt="Parent Guidance Session" class="w-full h-48 object-cover" loading="lazy">
+                                </div>
+                                <div class="p-6">
+                                    <h3 class="font-Inter text-xl font-bold text-gray-900 mb-2">Guiding in Digital Age</h3>
+                                    <p class="font-Inter text-gray-600 mb-3">Students-Teacher Conference</p>
+                                    <p class="font-Inter text-sm text-gray-500 mb-4">200+ students, teachers</p>
+                                    <div class="flex items-center justify-between">
+                                        <span class="font-Inter text-sm text-blue-600 font-semibold"></span>
+                                        <span class="text-white text-xs">▶</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Optional: scroll hint for mobile -->
+                    <div class="block md:hidden text-center mt-4 text-gray-400 text-sm">Swipe to see more &rarr;</div>
+                </section>
+            </div>
+
+            <!-- Media Section -->
+            <div id="root">
+                <section id="media" class="py-12 bg-white">
+                    <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                        <div class="text-center mb-6">
+                            <h2 class="font-Inter text-4xl font-bold text-gray-900 mb-2" style="margin-top:-32px;">Media</h2>
+                            <p class="font-Inter text-xl text-gray-600 max-w-3xl mx-auto">
+                               Media Coverage of Various Events in Regional / National Papers
+                            </p>
+                        </div>
+                        <!-- Responsive horizontal scroll on mobile, grid on desktop -->
+                        <div class="mobile-scroll-container">
+                            <div class="mobile-scroll-content">
+                                <!-- Card 1 -->
+                                <div class="mobile-scroll-item bg-white rounded-xl border-4 border-black overflow-hidden hover:shadow-lg hover:-translate-y-2 transition-all duration-300">
+                                    <div class="relative">
+                                        <img src="https://coachmanish.com/wp-content/uploads/2025/06/kcc-English.jpg"
+                                            alt="Career Guidance Workshop" class="w-full h-50 object-cover" loading="lazy">
+                                    </div>
+                                    <div class="p-6">
+                                        <h3 class="font-Inter text-xl font-bold text-gray-900 mb-2">Coverage in Deccan Herald</h3>
+                                        <p class="font-Inter text-gray-600 mb-3"></p>
+                                        <p class="font-Inter text-sm text-gray-500 mb-4"></p>
+                                        <div class="flex items-center justify-between">
+                                            <span class="font-Inter text-sm text-blue-600 font-semibold"></span>
+                                            <span class="text-white text-xs">▶</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <!-- Card 5 (new card) -->
+                                <div class="mobile-scroll-item bg-white rounded-xl border-4 border-black overflow-hidden hover:shadow-lg hover:-translate-y-2 transition-all duration-300">
+                                    <div class="relative">
+                                        <img src="https://coachmanish.com/wp-content/uploads/2025/06/Kcc-hindi-e1750420484377.jpg"
+                                            alt="JITO Hindi Paper" class="w-full h-100 object-cover" loading="lazy">
+                                    </div>
+                                    <div class="p-6">
+                                        <h3 class="font-Inter text-xl font-bold text-gray-900 mb-2">Coverge In Rajasthan Pathrika</h3>
+                                        <p class="font-Inter text-gray-600 mb-3"></p>
+                                        <p class="font-Inter text-sm text-gray-500 mb-4"></p>
+                                        <div class="flex items-center justify-between">
+                                            <span class="font-Inter text-sm text-blue-600 font-semibold"></span>
+                                            <span class="text-white text-xs">▶</span>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                 <!-- Card 5 (new card) -->
+                                <div class="mobile-scroll-item bg-white rounded-xl border-4 border-black overflow-hidden hover:shadow-lg hover:-translate-y-2 transition-all duration-300">
+                                    <div class="relative">
+                                        <img src="https://coachmanish.com/wp-content/uploads/2025/06/Toastmaster.png"
+                                            alt="JITO Hindi Paper" class="w-full h-100 object-cover" loading="lazy">
+                                    </div>
+                                    <div class="p-6">
+                                        <h3 class="font-Inter text-xl font-bold text-gray-900 mb-2">Toastmasters District Contest Coverage </h3>
+                                        <p class="font-Inter text-gray-600 mb-3"></p>
+                                        <p class="font-Inter text-sm text-gray-500 mb-4"></p>
+                                        <div class="flex items-center justify-between">
+                                            <span class="font-Inter text-sm text-blue-600 font-semibold"></span>
+                                            <span class="text-white text-xs">▶</span>
+                                        </div>
+                                    </div>
+                                </div>
+
+
+                                <!-- Card 3 -->
+                                <div class="mobile-scroll-item bg-white rounded-xl border-4 border-black overflow-hidden hover:shadow-lg hover:-translate-y-2 transition-all duration-300">
+                                    <div class="relative">
+                                        <img src="https://coachmanish.com/wp-content/uploads/2025/06/kcc-paper-3-e1749898218500.jpg"
+                                            alt="Industry Leadership Talk" class="w-full h-50 object-cover" loading="lazy">
+                                    </div>
+                                    <div class="p-6">
+                                        <h3 class="font-Inter text-xl font-bold text-gray-900 mb-2">Kannada Regional Daily Samyukta Karnataka</h3>
+                                        <p class="font-Inter text-gray-600 mb-3"></p>
+                                        <p class="font-Inter text-sm text-gray-500 mb-4"></p>
+                                        <div class="flex items-center justify-between">
+                                            <span class="font-Inter text-sm text-blue-600 font-semibold"></span>
+                                            <span class="text-white text-xs">▶</span>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Card 4 -->
+                                <div class="mobile-scroll-item bg-white rounded-xl border-4 border-black overflow-hidden hover:shadow-lg hover:-translate-y-2 transition-all duration-300">
+                                    <div class="relative">
+                                        <img src="https://coachmanish.com/wp-content/uploads/2025/06/kcc-paper-2.jpg"
+                                            alt="Parent Guidance Session" class="w-full h- object-cover" loading="lazy">
+                                    </div>
+                                    <div class="p-6">
+                                        <h3 class="font-Inter text-xl font-bold text-gray-900 mb-2">Seminar For SMB's</h3>
+                                        <p class="font-Inter text-gray-600 mb-3"></p>
+                                        <p class="font-Inter text-sm text-gray-500 mb-4"></p>
+                                        <div class="flex items-center justify-between">
+                                            <span class="font-Inter text-sm text-blue-600 font-semibold"></span>
+                                            <span class="text-white text-xs">▶</span>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Card 2 -->
+                                <div class="mobile-scroll-item bg-white rounded-xl border-4 border-black overflow-hidden hover:shadow-lg hover:-translate-y-2 transition-all duration-300">
+                                    <div class="relative">
+                                        <img src="https://coachmanish.com/wp-content/uploads/2025/06/jito-jobs1.jpeg"
+                                            alt="Student Motivation Session" class="w-full h-50 object-cover" loading="lazy">
+                                    </div>
+                                    <div class="p-6">
+                                        <h3 class="font-Inter text-xl font-bold text-gray-900 mb-2">Job Fair for Local Youth </h3>
+                                        <p class="font-Inter text-gray-600 mb-3"></p>
+                                        <p class="font-Inter text-sm text-gray-500 mb-4"></p>
+                                        <div class="flex items-center justify-between">
+                                            <span class="font-Inter text-sm text-blue-600 font-semibold"></span>
+                                            <span class="text-white text-xs">▶</span>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Card 5 (new card) -->
+                                <div class="mobile-scroll-item bg-white rounded-xl border-4 border-black overflow-hidden hover:shadow-lg hover:-translate-y-2 transition-all duration-300">
+                                    <div class="relative">
+                                        <img src="https://coachmanish.com/wp-content/uploads/2025/06/jito-hindi-paper.jpg"
+                                            alt="JITO Hindi Paper" class="w-full h-100 object-cover" loading="lazy">
+                                    </div>
+                                    <div class="p-6">
+                                        <h3 class="font-Inter text-xl font-bold text-gray-900 mb-2">Job Fair Coverage in Hindi</h3>
+                                        <p class="font-Inter text-gray-600 mb-3"></p>
+                                        <p class="font-Inter text-sm text-gray-500 mb-4"></p>
+                                        <div class="flex items-center justify-between">
+                                            <span class="font-Inter text-sm text-blue-600 font-semibold"></span>
+                                            <span class="text-white text-xs">▶</span>
+                                        </div>
+                                    </div>
+                                </div>
+
+                        
+                                
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+            
+            <!-- Awards Section -->
+            <div id="root">
+                <section id="awards" class="py-12 bg-gray-50">
+                    <div class="container mx-auto px-4 sm:px-6 lg:px-8" id="el-cojk0nm7">
+                        <div class="text-center mb-6" id="el-kdbczxqv">
+                            <h2 class="font-Inter text-4xl font-bold text-gray-900 mb-2" id="el-n7g7osxx">Certifications</h2>
+                            <p class="font-Inter text-xl text-gray-600 max-w-3xl mx-auto" id="el-6s62wvkj">
+                                Recognition of Service from Various Organisations
+                            </p>
+                        </div>
+
+                        <!-- Awards Grid -->
+                        <div class="gallery-grid" id="el-03hitaav">
+                            <!-- Award 2 -->
+                            <div class="award-card bg-white rounded-xl border border-gray-200 overflow-hidden hover:shadow-lg transition-all duration-300 cursor-pointer group" id="el-ztt8wxkt">
+                                <div class="relative" id="el-7b0euadw">
+                                    <img src="https://coachmanish.com/wp-content/uploads/2025/06/certificate-2-scaled.jpg"
+                                        alt="Outstanding Speaker Recognition"
+                                        class="w-full h-50 object-contain group-hover:scale-105 transition-transform duration-300"
+                                        loading="lazy" id="el-gifefp3w">
+                                    <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-60 transition-all duration-300 flex items-center justify-center" id="el-cmi46nh7">
+                                        <div class="text-white text-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 p-4" id="el-634f3qyl">
+                                            <h3 class="font-Inter text-xl font-bold mb-2" id="el-h7s15kwp">Outstanding Speaker Recognition</h3>
+                                            <p class="font-Inter text-sm mb-1" id="el-yz7dy5aa">Toastmasters International</p>
+                                            <p class="font-Inter text-sm" id="el-xqe5ljh1">2020</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="p-6" id="el-edtuew6v">
+                                    <div class="h-16 flex items-center justify-center" id="el-7qqrso8x">
+                                        <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center" id="el-zkcluygz">
+                                            <span class="text-blue-600 text-xl" id="el-eii1ou92">🎤</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Award 3 -->
+                            <div class="award-card bg-white rounded-xl border border-gray-200 overflow-hidden hover:shadow-lg transition-all duration-300 cursor-pointer group" id="el-25968p7d">
+                                <div class="relative" id="el-pmmu0imh">
+                                    <img src="https://coachmanish.com/wp-content/uploads/2025/06/certificate-3-scaled.jpg"
+                                        alt="Education Innovation Award" class="w-full h-50 object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy" id="el-5jgrvzlu">
+                                    <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-60 transition-all duration-300 flex items-center justify-center" id="el-folxwkoi">
+                                        <div class="text-white text-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 p-4" id="el-w7ac3i6f">
+                                            <h3 class="font-Inter text-xl font-bold mb-2" id="el-g6257hh6">Tie Infra Summit</h3>
+                                            <p class="font-Inter text-sm mb-1" id="el-549o38mf">Lets's Build North Karnataka</p>
+                                            <p class="font-Inter text-sm" id="el-nrp2zuq9">2021</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="p-6" id="el-bo1udim8">
+                                    <div class="h-16 flex items-center justify-center" id="el-6v0xudm4">
+                                        <div class="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center" id="el-rbktne9v">
+                                            <span class="text-green-600 text-xl" id="el-44ppytzw">💡</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Award 1 -->
+                            <div class="award-card bg-white rounded-xl border border-gray-200 overflow-hidden hover:shadow-lg transition-all duration-300 cursor-pointer group" id="el-yqdfgl8k">
+                                <div class="relative" id="el-p4o9n3ot">
+                                    <img src="https://coachmanish.com/wp-content/uploads/2025/06/certificate-4-scaled.jpg"
+                                        alt="Excellence in Career Guidance Award"
+                                        class="w-full h-50 object-cover group-hover:scale-105 transition-transform duration-300"
+                                        loading="lazy"
+                                        id="el-f7xxdhh4">
+                                    <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-60 transition-all duration-300 flex items-center justify-center" id="el-cwf3k4lq">
+                                        <div class="text-white text-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 p-4" id="el-eytkoml9">
+                                            <h3 class="font-Inter text-xl font-bold mb-2" id="el-pz2wjhj2">Round Table India</h3>
+                                            <p class="font-Inter text-sm mb-1" id="el-rm1dfj1b">Service Through Fellowship</p>
+                                            <p class="font-Inter text-sm" id="el-edzi6c81">2024</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="p-6" id="el-t6oy42v7">
+                                    <div class="h-16 flex items-center justify-center" id="el-i958edkg">
+                                        <div class="w-12 h-12 bg-yellow-100 rounded-full flex items-center justify-center" id="el-1l3z4thw">
+                                            <span class="text-yellow-600 text-xl" id="el-8s6ppxdp">🏆</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Award 2 -->
+                            <div class="award-card bg-white rounded-xl border border-gray-200 overflow-hidden hover:shadow-lg transition-all duration-300 cursor-pointer group" id="el-ztt8wxkt">
+                                <div class="relative" id="el-7b0euadw">
+                                    <img src="https://coachmanish.com/wp-content/uploads/2025/06/Career-DMIT.png"
+                                        alt="Outstanding Speaker Recognition"
+                                        class="w-full h-50 object-contain group-hover:scale-105 transition-transform duration-300"
+                                        loading="lazy" id="el-gifefp3w">
+                                    <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-60 transition-all duration-300 flex items-center justify-center" id="el-cmi46nh7">
+                                        <div class="text-white text-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 p-4" id="el-634f3qyl">
+                                            <h3 class="font-Inter text-xl font-bold mb-2" id="el-h7s15kwp">Career Coaching</h3>
+                                            <p class="font-Inter text-sm mb-1" id="el-yz7dy5aa">Assessment of Skills</p>
+                                            <p class="font-Inter text-sm" id="el-xqe5ljh1">2024</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="p-6" id="el-edtuew6v">
+                                    <div class="h-16 flex items-center justify-center" id="el-7qqrso8x">
+                                        <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center" id="el-zkcluygz">
+                                            <span class="text-blue-600 text-xl" id="el-eii1ou92">🎤</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                           
+
+                            <!-- Award 1 -->
+                            <div class="award-card bg-white rounded-xl border border-gray-200 overflow-hidden hover:shadow-lg transition-all duration-300 cursor-pointer group" id="el-yqdfgl8k">
+                                <div class="relative" id="el-p4o9n3ot">
+                                    <img src="https://coachmanish.com/wp-content/uploads/2025/09/cert.-nit-1-scaled.jpg"
+                                        alt="Excellence in Career Guidance Award"
+                                        class="w-full h-50 object-cover group-hover:scale-105 transition-transform duration-300"
+                                        loading="lazy"
+                                        id="el-f7xxdhh4">
+                                    <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-60 transition-all duration-300 flex items-center justify-center" id="el-cwf3k4lq">
+                                        <div class="text-white text-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 p-4" id="el-eytkoml9">
+                                            <h3 class="font-Inter text-xl font-bold mb-2" id="el-pz2wjhj2">Envisioning Tomorrow's University </h3>
+                                            <p class="font-Inter text-sm mb-1" id="el-rm1dfj1b">MIT World Peace </p>
+                                            <p class="font-Inter text-sm" id="el-edzi6c81">2025</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="p-6" id="el-t6oy42v7">
+                                    <div class="h-16 flex items-center justify-center" id="el-i958edkg">
+                                        <div class="w-12 h-12 bg-yellow-100 rounded-full flex items-center justify-center" id="el-1l3z4thw">
+                                            <span class="text-yellow-600 text-xl" id="el-8s6ppxdp">🏆</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Award 4 -->
+                            <div class="award-card bg-white rounded-xl border border-gray-200 overflow-hidden hover:shadow-lg transition-all duration-300 cursor-pointer group" id="el-3diq6nx7">
+                                <div class="relative" id="el-p6j6nb23">
+                                    <img src="https://coachmanish.com/wp-content/uploads/2025/06/Bosch.png"
+                                        alt="Community Impact Award" class="w-full h-120 object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy" id="el-7oq5tlzf">
+                                    <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-60 transition-all duration-300 flex items-center justify-center" id="el-6gqvjkn9">
+                                        <div class="text-white text-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 p-4" id="el-4nfbz5tt">
+                                            <h3 class="font-Inter text-xl font-bold mb-2" id="el-n3gpi8l5">Bosch Skill India</h3>
+                                            <p class="font-Inter text-sm mb-1" id="el-ps5exygl">Certificate of Appreciation</p>
+                                            <p class="font-Inter text-sm" id="el-ynafdlen">2021</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="p-6" id="el-m2k175xu">
+                                    <div class="h-16 flex items-center justify-center" id="el-99d5t4yk">
+                                        <div class="w-12 h-12 bg-purple-100 rounded-full flex items-center justify-center" id="el-gefwhb1p">
+                                            <span class="text-purple-600 text-xl" id="el-pvshxq2k">🌟</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Award 6 -->
+                            <div class="award-card bg-white rounded-xl border border-gray-200 overflow-hidden hover:shadow-lg transition-all duration-300 cursor-pointer group" id="el-xxxjr6rp">
+                                <div class="relative" id="el-pqpczu48">
+                                    <img src="https://coachmanish.com/wp-content/uploads/2025/06/deep-parenting-cert-scaled.jpg"
+                                        alt="Leadership in Education" class="w-full h-50 object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy" id="el-mqzzqi36">
+                                    <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-60 transition-all duration-300 flex items-center justify-center" id="el-0kjhu9p9">
+                                        <div class="text-white text-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 p-4" id="el-07z2s922">
+                                            <h3 class="font-Inter text-xl font-bold mb-2" id="el-58z623tx"> Parenting Coach</h3>
+                                            <p class="font-Inter text-sm mb-1" id="el-m74lup25">Development Empowering & Effective </p>
+                                            <p class="font-Inter text-sm" id="el-03hbtz7x">2022</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="p-6" id="el-icfwt77e">
+                                    <div class="h-16 flex items-center justify-center" id="el-zxoxxbe7">
+                                        <div class="w-12 h-12 bg-indigo-100 rounded-full flex items-center justify-center" id="el-iij9ox3x">
+                                            <span class="text-indigo-600 text-xl" id="el-0v3triix">👑</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Award 5 -->
+                            <div class="award-card bg-white rounded-xl border border-gray-200 overflow-hidden hover:shadow-lg transition-all duration-300 cursor-pointer group" id="el-odlooxxy">
+                                <div class="relative" id="el-1bfxyxs6">
+                                    <img src="https://coachmanish.com/wp-content/uploads/2025/06/Britishcouncil_page-0001.jpg"
+                                        alt="Youth Mentorship Excellence" class="w-full h-130 object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy" id="el-mmibztoc">
+                                    <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-60 transition-all duration-300 flex items-center justify-center" id="el-x5gykyjo">
+                                        <div class="text-white text-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 p-4" id="el-iobib6zr">
+                                            <h3 class="font-Inter text-xl font-bold mb-2" id="el-m5s4buh9">British Council</h3>
+                                            <p class="font-Inter text-sm mb-1" id="el-9g582j9b">Upper Intermediate 1</p>
+                                            <p class="font-Inter text-sm" id="el-u4memoku">2021</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="p-6" id="el-0b9ddlgg">
+                                    <div class="h-16 flex items-center justify-center" id="el-vc6fwdzf">
+                                        <div class="w-12 h-12 bg-red-100 rounded-full flex items-center justify-center" id="el-odmu5gx5">
+                                            <span class="text-red-600 text-xl" id="el-950idayp">🎯</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+            
+            <!-- Awards Section -->
+            <div id="root">
+                <section id="awards" class="py-6 bg-gray-50">
+                    <div class="container mx-auto px-4 sm:px-6 lg:px-8" id="el-cojk0nm7">
+                        <div class="text-center mb-2 mt-[-32px]" id="el-kdbczxqv">
+                            <h2 class="font-Inter text-4xl font-bold text-gray-900 mb-1" id="el-n7g7osxx">Awards</h2>
+                            <p class="font-Inter text-xl text-gray-600 max-w-3xl mx-auto" id="el-6s62wvkj">
+                                 Excellence In Training and Placement for Institution & Individual 
+                            </p>
+                        </div>
+
+                        <!-- Awards Grid -->
+                        <div class="gallery-grid" id="el-03hitaav">
+                            
+                            
+                            <!-- Award 1 -->
+                            <div class="award-card bg-white border-4 border-blue-600 rounded-xl overflow-hidden hover:shadow-lg transition-all duration-300 cursor-pointer group flex flex-col">
+                                <div class="flex-1 flex">
+                                    <div class="relative z-10 flex-1" id="el-p4o9n3ot">
+                                        <img src="https://coachmanish.com/wp-content/uploads/2024/12/WhatsApp-Image-2024-12-23-at-5.20.27-PM-scaled.jpeg"
+                                            alt="Excellence in Career Guidance Award" class="w-full h-50 object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy" id="el-f7xxdhh4">
+                                        <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-60 transition-all duration-300 flex items-center justify-center" id="el-cwf3k4lq">
+                                            <div class="text-white text-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 p-4" id="el-eytkoml9">
+                                                <h3 class="font-Inter text-xl font-bold mb-2" id="el-pz2wjhj2">Internet Lifestyle Hub</h3>
+                                                <p class="font-Inter text-sm mb-1" id="el-rm1dfj1b">Hall of Fame Awards</p>
+                                                <p class="font-Inter text-sm" id="el-edzi6c81">2024</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="p-6 z-10 relative" id="el-t6oy42v7">
+                                    <div class="h-16 flex items-center justify-center" id="el-i958edkg">
+                                        <div class="w-12 h-12 bg-yellow-100 rounded-full flex items-center justify-center" id="el-1l3z4thw">
+                                            <span class="text-yellow-600 text-xl" id="el-8s6ppxdp">🏆</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Award 5 -->
+                            <div class="award-card bg-white border-4 border-blue-600 rounded-xl overflow-hidden hover:shadow-lg transition-all duration-300 cursor-pointer group flex flex-col">
+                                <div class="flex-1 flex">
+                                    <div class="relative z-10 flex-1" id="el-1bfxyxs6">
+                                        <img src="https://coachmanish.com/wp-content/uploads/2025/09/iiit-nit-award-scaled-e1756796125329.jpeg"
+                                            alt="Youth Mentorship Excellence" class="w-full h-50 object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy" id="el-mmibztoc">
+                                        <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-60 transition-all duration-300 flex items-center justify-center" id="el-x5gykyjo">
+                                            <div class="text-white text-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 p-4" id="el-iobib6zr">
+                                                <h3 class="font-Inter text-xl font-bold mb-2" id="el-m5s4buh9">National University Conference</h3>
+                                                <p class="font-Inter text-sm mb-1" id="el-9g582j9b">MIT World Peace Goa  </p>
+                                                <p class="font-Inter text-sm" id="el-u4memoku">2025</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="p-6 z-10 relative" id="el-0b9ddlgg">
+                                    <div class="h-16 flex items-center justify-center" id="el-vc6fwdzf">
+                                        <div class="w-12 h-12 bg-red-100 rounded-full flex items-center justify-center" id="el-odmu5gx5">
+                                            <span class="text-red-600 text-xl" id="el-950idayp">🎯</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Award 2 -->
+                            <div class="award-card bg-white border-4 border-blue-600 rounded-xl overflow-hidden hover:shadow-lg transition-all duration-300 cursor-pointer group flex flex-col">
+                                <div class="flex-1 flex">
+                                    <div class="relative z-10 flex-1" id="el-7b0euadw">
+                                        <img src="https://coachmanish.com/wp-content/uploads/2025/06/WhatsApp-Image-2025-06-09-at-17.42.51_aee66a5d.jpg"
+                                            alt="Outstanding Speaker Recognition" class="w-full h-50 object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy" id="el-gifefp3w">
+                                        <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-60 transition-all duration-300 flex items-center justify-center" id="el-cmi46nh7">
+                                            <div class="text-white text-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 p-4" id="el-634f3qyl">
+                                                <h3 class="font-Inter text-xl font-bold mb-2" id="el-h7s15kwp">Karnataka Chamber of Commerce</h3>
+                                                <p class="font-Inter text-sm mb-1" id="el-yz7dy5aa">AI Retail Mastery</p>
+                                                <p class="font-Inter text-sm" id="el-xqe5ljh1">2025</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="p-6 z-10 relative" id="el-edtuew6v">
+                                    <div class="h-16 flex items-center justify-center" id="el-7qqrso8x">
+                                        <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center" id="el-zkcluygz">
+                                            <span class="text-blue-600 text-xl" id="el-eii1ou92">🎤</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Award 3 -->
+                            <div class="award-card bg-white border-4 border-blue-600 rounded-xl overflow-hidden hover:shadow-lg transition-all duration-300 cursor-pointer group flex flex-col">
+                                <div class="flex-1 flex">
+                                    <div class="relative z-10 flex-1" id="el-pmmu0imh">
+                                        <img src="https://coachmanish.com/wp-content/uploads/2025/06/1.Shiv-Khera-Leadership-coach.jpg"
+                                            alt="Education Innovation Award" class="w-full h-50 object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy" id="el-5jgrvzlu">
+                                        <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-60 transition-all duration-300 flex items-center justify-center" id="el-folxwkoi">
+                                            <div class="text-white text-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 p-4" id="el-w7ac3i6f">
+                                                <h3 class="font-Inter text-xl font-bold mb-2" id="el-g6257hh6">Shiv Khera Leadership Training</h3>
+                                                <p class="font-Inter text-sm mb-1" id="el-549o38mf"></p>
+                                                <p class="font-Inter text-sm" id="el-nrp2zuq9">2023</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="p-6 z-10 relative" id="el-bo1udim8">
+                                    <div class="h-16 flex items-center justify-center" id="el-6v0xudm4">
+                                        <div class="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center" id="el-rbktne9v">
+                                            <span class="text-green-600 text-xl" id="el-44ppytzw">💡</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Award 4 -->
+                            <div class="award-card bg-white border-4 border-blue-600 rounded-xl overflow-hidden hover:shadow-lg transition-all duration-300 cursor-pointer group flex flex-col">
+                                <div class="flex-1 flex">
+                                    <div class="relative z-10 flex-1" id="el-p6j6nb23">
+                                        <img src="https://coachmanish.com/wp-content/uploads/2025/09/Sanskaar.jpg"
+                                            alt="Community Impact Award" class="w-full h-50 object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy" id="el-7oq5tlzf">
+                                        <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-60 transition-all duration-300 flex items-center justify-center" id="el-6gqvjkn9">
+                                            <div class="text-white text-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 p-4" id="el-4nfbz5tt">
+                                                <h3 class="font-Inter text-xl font-bold mb-2" id="el-n3gpi8l5">Best Training Center</h3>
+                                                <p class="font-Inter text-sm mb-1" id="el-ps5exygl">Educadd Partners Meet</p>
+                                                <p class="font-Inter text-sm" id="el-ynafdlen">2022</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="p-6 z-10 relative" id="el-m2k175xu">
+                                    <div class="h-16 flex items-center justify-center" id="el-99d5t4yk">
+                                        <div class="w-12 h-12 bg-purple-100 rounded-full flex items-center justify-center" id="el-gefwhb1p">
+                                            <span class="text-purple-600 text-xl" id="el-pvshxq2k">🌟</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                             <!-- Award 4 -->
+                            <div class="award-card bg-white border-4 border-blue-600 rounded-xl overflow-hidden hover:shadow-lg transition-all duration-300 cursor-pointer group flex flex-col">
+                                <div class="flex-1 flex">
+                                    <div class="relative z-10 flex-1" id="el-p6j6nb23">
+                                        <img src="https://coachmanish.com/wp-content/uploads/2025/09/Sanskaar.jpg"
+                                            alt="Community Impact Award" class="w-full h-50 object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy" id="el-7oq5tlzf">
+                                        <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-60 transition-all duration-300 flex items-center justify-center" id="el-6gqvjkn9">
+                                            <div class="text-white text-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 p-4" id="el-4nfbz5tt">
+                                                <h3 class="font-Inter text-xl font-bold mb-2" id="el-n3gpi8l5">Decode Your Career</h3>
+                                                <p class="font-Inter text-sm mb-1" id="el-ps5exygl">Sanskaar CBSE School</p>
+                                                <p class="font-Inter text-sm" id="el-ynafdlen">2025</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="p-6 z-10 relative" id="el-m2k175xu">
+                                    <div class="h-16 flex items-center justify-center" id="el-99d5t4yk">
+                                        <div class="w-12 h-12 bg-purple-100 rounded-full flex items-center justify-center" id="el-gefwhb1p">
+                                            <span class="text-purple-600 text-xl" id="el-pvshxq2k">🌟</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Award 7 -->
+                            <div class="award-card bg-white border-4 border-blue-600 rounded-xl overflow-hidden hover:shadow-lg transition-all duration-300 cursor-pointer group flex flex-col">
+                                <div class="flex-1 flex">
+                                    <div class="relative z-10 flex-1" id="el-p6j6nb23">
+                                        <img src="https://coachmanish.com/wp-content/uploads/2025/06/award-tm1.jpg"
+                                            alt="Community Impact Award" class="w-full h-50 object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy" id="el-7oq5tlzf">
+                                        <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-60 transition-all duration-300 flex items-center justify-center" id="el-6gqvjkn9">
+                                            <div class="text-white text-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 p-4" id="el-4nfbz5tt">
+                                                <h3 class="font-Inter text-xl font-bold mb-2" id="el-n3gpi8l5">Area Director Award</h3>
+                                                <p class="font-Inter text-sm mb-1" id="el-ps5exygl">Toastmaster's Club Bangalore</p>
+                                                <p class="font-Inter text-sm" id="el-ynafdlen">2020</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="p-6 z-10 relative" id="el-m2k175xu">
+                                    <div class="h-16 flex items-center justify-center" id="el-99d5t4yk">
+                                        <div class="w-12 h-12 bg-purple-100 rounded-full flex items-center justify-center" id="el-gefwhb1p">
+                                            <span class="text-purple-600 text-xl" id="el-pvshxq2k">🌟</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Award 6 -->
+                            <div class="award-card bg-white border-4 border-blue-600 rounded-xl overflow-hidden hover:shadow-lg transition-all duration-300 cursor-pointer group flex flex-col">
+                                <div class="flex-1 flex">
+                                    <div class="relative z-10 flex-1" id="el-pqpczu48">
+                                        <img src="https://coachmanish.com/wp-content/uploads/2025/06/IMG-20250609-WA0051-scaled.jpg"
+                                            alt="Leadership in Education" class="w-full h-50 object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy" id="el-mqzzqi36">
+                                        <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-60 transition-all duration-300 flex items-center justify-center" id="el-0kjhu9p9">
+                                            <div class="text-white text-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 p-4" id="el-07z2s922">
+                                                <h3 class="font-Inter text-xl font-bold mb-2" id="el-58z623tx">Leadership in Education</h3>
+                                                <p class="font-Inter text-sm mb-1" id="el-m74lup25">Bosch Bridge CSR</p>
+                                                <p class="font-Inter text-sm" id="el-03hbtz7x">2023</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="p-6 z-10 relative" id="el-icfwt77e">
+                                    <div class="h-16 flex items-center justify-center" id="el-zxoxxbe7">
+                                        <div class="w-12 h-12 bg-indigo-100 rounded-full flex items-center justify-center" id="el-iij9ox3x">
+                                            <span class="text-indigo-600 text-xl" id="el-0v3triix">👑</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            
+
+                            <!-- Award 5 (last card) -->
+                            <div class="award-card bg-white border-4 border-blue-600 rounded-xl overflow-hidden hover:shadow-lg transition-all duration-300 cursor-pointer group flex flex-col">
+                                <div class="flex-1 flex">
+                                    <div class="relative z-10 flex-1" id="el-1bfxyxs6">
+                                        <img src="https://coachmanish.com/wp-content/uploads/2025/06/WhatsApp-Image-2025-06-14-at-17.04.01_4715a125-scaled-e1750427502261.jpg"
+                                            alt="Youth Mentorship Excellence" class="w-full h-50 object-cover group-hover:scale-105 transition-transform duration-300 rounded-lg" loading="lazy" id="el-mmibztoc">
+                                        <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-60 transition-all duration-300 flex items-center justify-center" id="el-x5gykyjo">
+                                            <div class="text-white text-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 p-4" id="el-iobib6zr">
+                                                <h3 class="font-Inter text-xl font-bold mb-2" id="el-m5s4buh9">Youth Mentorship Excellence</h3>
+                                                <p class="font-Inter text-sm mb-1" id="el-9g582j9b">National Youth Council</p>
+                                                <p class="font-Inter text-sm" id="el-u4memoku">2022</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="p-6 z-10 relative" id="el-0b9ddlgg">
+                                    <div class="h-16 flex items-center justify-center" id="el-vc6fwdzf">
+                                        <div class="w-12 h-12 bg-red-100 rounded-full flex items-center justify-center" id="el-odmu5gx5">
+                                <div class="flex-1 flex">
+                                    <div class="relative z-10 flex-1" id="el-1bfxyxs6">
+                                        <img src="https://coachmanish.com/wp-content/uploads/2025/09/Sanskaar.jpg"
+                                            alt="Youth Mentorship Excellence" class="w-full h-50 object-cover group-hover:scale-100 transition-transform duration-300 rounded-lg" loading="lazy" id="el-mmibztoc">
+                                        <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-60 transition-all duration-300 flex items-center justify-center" id="el-x5gykyjo">
+                                            <div class="text-white text-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 p-4" id="el-iobib6zr">
+                                                <h3 class="font-Inter text-xl font-bold mb-2" id="el-m5s4buh9">Youth Mentorship Excellence</h3>
+                                                <p class="font-Inter text-sm mb-1" id="el-9g582j9b">National Youth Council</p>
+                                                <p class="font-Inter text-sm" id="el-u4memoku">2022</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="p-6 z-10 relative" id="el-0b9ddlgg">
+                                    <div class="h-16 flex items-center justify-center" id="el-vc6fwdzf">
+                                        <div class="w-12 h-12 bg-red-100 rounded-full flex items-center justify-center" id="el-odmu5gx5">
+                                            <span class="text-red-600 text-xl" id="el-950idayp">🎯</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <!-- Gallery Section -->
+            <div id="root">
+                <section id="awards" class="py-8 bg-gray-50">
+                    <div class="container mx-auto px-4 sm:px-6 lg:px-8" id="el-cojk0nm7">
+                        <div class="text-center mb-2" id="el-kdbczxqv">
+                            <h2 class="font-Inter text-4xl font-bold text-gray-900 mb-1 mt-[-32px]" id="el-n7g7osxx">Gallery</h2>
+                            <p class="font-Inter text-xl text-gray-600 max-w-3xl mx-auto" id="el-6s62wvkj">
+                               Networking To Industry Leaders In Various Events and Conferences.
+                            </p>
+                        </div>
+
+                        <!-- Gallery Grid -->
+                        <div class="gallery-grid" id="el-03hitaav">
+                            <!-- Award 2 -->
+                            <div class="award-card bg-white rounded-xl border border-gray-200 overflow-hidden hover:shadow-lg transition-all duration-300 cursor-pointer group" id="el-ztt8wxkt">
+                                <div class="relative" id="el-7b0euadw">
+                                    <img src="https://coachmanish.com/wp-content/uploads/2024/12/WhatsApp-Image-2024-12-21-at-5.42.16-PM-scaled-e1734950355692.jpeg"
+                                        alt="Outstanding Speaker Recognition"
+                                        class="w-full h-50 object-contain group-hover:scale-105 transition-transform duration-300"
+                                        loading="lazy" id="el-gifefp3w">
+                                </div>
+                                <div class="p-6" id="el-edtuew6v">
+                                    <div class="h-16 flex items-center justify-center" id="el-7qqrso8x">
+                                        <span class="font-Inter text-lg font-bold text-gray-900 text-center w-full block">Sabeer Bhatia - Co-Founder of Hotmail</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Award 3 -->
+                            <div class="award-card bg-white rounded-xl border border-gray-200 overflow-hidden hover:shadow-lg transition-all duration-300 cursor-pointer group" id="el-25968p7d">
+                                <div class="relative" id="el-pmmu0imh">
+                                    <img src="https://coachmanish.com/wp-content/uploads/2024/08/Sadguru.jpeg"
+                                        alt="Sadhguru - Isha Foundation" class="w-full h-50 object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy" id="el-5jgrvzlu">
+                                </div>
+                                <div class="p-6" id="el-bo1udim8">
+                                    <div class="h-16 flex items-center justify-center" id="el-6v0xudm4">
+                                        <span class="font-Inter text-lg font-bold text-gray-900 text-center w-full block">Sadhguru - Isha Foundation</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Award 1 -->
+                            <div class="award-card bg-white rounded-xl border border-gray-200 overflow-hidden hover:shadow-lg transition-all duration-300 cursor-pointer group" id="el-yqdfgl8k">
+                                <div class="relative" id="el-p4o9n3ot">
+                                    <img src="https://coachmanish.com/wp-content/uploads/2024/12/WhatsApp-Image-2024-12-21-at-6.34.48-PM-e1749903879231.jpeg"
+                                        alt="Excellence in Career Guidance Award"
+                                        class="w-full h-50 object-cover group-hover:scale-105 transition-transform duration-300"
+                                        loading="lazy"
+                                        id="el-f7xxdhh4">
+                                </div>
+                                <div class="p-6" id="el-t6oy42v7">
+                                    <div class="h-16 flex items-center justify-center" id="el-i958edkg">
+                                        <span class="font-Inter text-lg font-bold text-gray-900 text-center w-full block">Deepak Chopra - Author and Medicine Advocate</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Award 2 -->
+                            <div class="award-card bg-white rounded-xl border border-gray-200 overflow-hidden hover:shadow-lg transition-all duration-300 cursor-pointer group" id="el-ztt8wxkt">
+                                <div class="relative" id="el-7b0euadw">
+                                    <img src="https://coachmanish.com/wp-content/uploads/2024/12/WhatsApp-Image-2024-12-21-at-5.42.21-PM-2-scaled.jpeg"
+                                        alt="Outstanding Speaker Recognition"
+                                        class="w-full h-50 object-contain group-hover:scale-105 transition-transform duration-300"
+                                        loading="lazy" id="el-gifefp3w">
+                                </div>
+                                <div class="p-6" id="el-edtuew6v">
+                                    <div class="h-16 flex items-center justify-center" id="el-7qqrso8x">
+                                        <span class="font-Inter text-lg font-bold text-gray-900 text-center w-full block">Dr. A Velumani - Thyrocare Founder</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- Award 3 -->
+                            <div class="award-card bg-white rounded-xl border border-gray-200 overflow-hidden hover:shadow-lg transition-all duration-300 cursor-pointer group" id="el-25968p7d">
+                                <div class="relative" id="el-pmmu0imh">
+                                    <img src="https://coachmanish.com/wp-content/uploads/2024/12/WhatsApp-Image-2024-12-21-at-5.42.21-PM-1-scaled.jpeg"
+                                        alt="Ankur Warikoo - Author and Social Media Influencer" class="w-full h-50 object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy" id="el-5jgrvzlu">
+                                </div>
+                                <div class="p-6" id="el-bo1udim8">
+                                    <div class="h-16 flex items-center justify-center" id="el-6v0xudm4">
+                                        <span class="font-Inter text-lg font-bold text-gray-900 text-center w-full block">Ankur Warikoo - Author and Social Media Influencer</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Award 1 -->
+                            <div class="award-card bg-white rounded-xl border border-gray-200 overflow-hidden hover:shadow-lg transition-all duration-300 cursor-pointer group" id="el-yqdfgl8k">
+                                <div class="relative" id="el-p4o9n3ot">
+                                    <img src="https://coachmanish.com/wp-content/uploads/2025/06/WhatsApp-Image-2025-06-14-at-17.04.03_6d4ef297-scaled.jpg"
+                                        alt="Excellence in Career Guidance Award"
+                                        class="w-full h-50 object-cover group-hover:scale-105 transition-transform duration-300"
+                                        loading="lazy"
+                                        id="el-f7xxdhh4">
+                                </div>
+                                <div class="p-6" id="el-t6oy42v7">
+                                    <div class="h-16 flex items-center justify-center" id="el-i958edkg">
+                                        <span class="font-Inter text-lg font-bold text-gray-900 text-center w-full block">
+                                            Sharan Hegde - Finance Influencer and Content Creator
+                                        </span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Award 4 -->
+                            <div class="award-card bg-white rounded-xl border border-gray-200 overflow-hidden hover:shadow-lg transition-all duration-300 cursor-pointer group" id="el-3diq6nx7">
+                                <div class="relative" id="el-p6j6nb23">
+                                    <img src="https://coachmanish.com/wp-content/uploads/2025/06/WhatsApp-Image-2025-06-14-at-17.04.02_4292812f-scaled.jpg"
+                                        alt="Community Impact Award" class="w-full h-120 object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy" id="el-7oq5tlzf">
+                                </div>
+                                <div class="p-6" id="el-m2k175xu">
+                                    <div class="h-16 flex items-center justify-center" id="el-99d5t4yk">
+                                        <span class="font-Inter text-lg font-bold text-gray-900 text-center w-full block">
+                                            Vivek Bindra - Indian motivational speaker, leadership consultant, and business coach
+                                        </span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Award 5 -->
+                            <div class="award-card bg-white rounded-xl border border-gray-200 overflow-hidden hover:shadow-lg transition-all duration-300 cursor-pointer group" id="el-odlooxxy">
+                                <div class="relative" id="el-1bfxyxs6">
+                                    <img src="https://coachmanish.com/wp-content/uploads/2024/12/WhatsApp-Image-2024-12-21-at-5.42.21-PM-scaled.jpeg"
+                                        alt="Peter Hughes - Apex Capital CEO" class="w-full h-130 object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy" id="el-mmibztoc">
+                                </div>
+                                <div class="p-6" id="el-0b9ddlgg">
+                                    <div class="h-16 flex items-center justify-center" id="el-vc6fwdzf">
+                                        <span class="font-Inter text-lg font-bold text-gray-900 text-center w-full block">
+                                            Peter Hughes - Apex Capital CEO
+                                        </span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Award 6 -->
+                            <div class="award-card bg-white rounded-xl border border-gray-200 overflow-hidden hover:shadow-lg transition-all duration-300 cursor-pointer group" id="el-xxxjr6rp">
+                                <div class="relative" id="el-pqpczu48">
+                                    <img src="https://coachmanish.com/wp-content/uploads/2024/12/WhatsApp-Image-2024-12-21-at-5.42.22-PM-scaled-e1750167534686.jpeg"
+                                        alt="Leadership in Education" class="w-full h-50 object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy" id="el-mqzzqi36">
+                                </div>
+                                <div class="p-6" id="el-icfwt77e">
+                                    <div class="h-16 flex items-center justify-center" id="el-zxoxxbe7">
+                                        <span class="font-Inter text-lg font-bold text-gray-900 text-center w-full block">
+                                            Andre Agassi - Tennis Legend
+                                        </span>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Award 10 -->
+                            <div class="award-card bg-white rounded-xl border border-gray-200 overflow-hidden hover:shadow-lg transition-all duration-300 cursor-pointer group" id="el-xxxjr6rp">
+                                <div class="relative" id="el-pqpczu48">
+                                    <img src="https://coachmanish.com/wp-content/uploads/2024/12/WhatsApp-Image-2024-12-21-at-5.42.20-PM-2-scaled.jpeg"
+                                        alt="Leadership in Education" class="w-full h-50 object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy" id="el-mqzzqi36">
+                                </div>
+                                <div class="p-6" id="el-icfwt77e">
+                                    <div class="h-16 flex items-center justify-center" id="el-zxoxxbe7">
+                                        <span class="font-Inter text-lg font-bold text-gray-900 text-center w-full block">
+                                            Mohandas Pai - Manipal Global Education Chairman<br>
+                                            Kris Gopalkrishnan - Infosys Co-Founder
+                                        </span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+
+            <div id="root">
+                <section id="tedx" class="py-20 bg-red-600" style="scroll-margin-top: 96px;">
+                    <div class="container mx-auto px-4 sm:px-6 lg:px-8" id="el-w3e2u8ne">
+                        <div class="grid lg:grid-cols-2 gap-12 items-center" id="el-kxzt0fnj">
+                            <!-- Content -->
+                            <div class="text-white space-y-8" id="el-0cw1bwuo">
+                                <div class="space-y-4" id="el-ljy18ea1">
+                                    <div class="flex items-center space-x-3 mb-4" id="el-yyo7pqvt">
+                                        <img src="https://images.unsplash.com/photo-1544509538-ae815ae18e20?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3w2MzQ2fDB8MXxzZWFyY2h8Mnx8VEVEeCUyNTIwc3RhZ2UlMjUyMHNldHVwJTI1MjBwcm9mZXNzaW9uYWwlMjUyMHJlZCUyNTIwYmFja2Ryb3B8ZW58MXwwfHx8MTc0OTEyOTU5N3ww&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080"
+                                            alt="TEDx Logo" class="w-16 h-16 object-contain" loading="lazy" id="el-g60v6c2v">
+                                        <h2 class="font-Inter text-4xl font-bold" id="el-pjwni5cm">TEDx Talk</h2>
+                                    </div>
+                                    <h3 class="font-Inter text-3xl font-bold leading-tight" id="el-3aumounl">
+                                        "From Unemployed Degrees to AI Empowered Careers"
+                                    </h3>
+                                    <p class="font-Inter text-xl text-red-100" id="el-8h98xcqs">
+                                        AI as a personal mentor and toolkit for every young person to bridge the gap between classroom and career
+                                    </p>
+                                </div>
+
+                                <div class="space-y-4" id="el-a7727vsf">
+                                    <p class="font-Inter text-lg text-red-100 leading-relaxed" id="el-pbl71ner">
+                                        The fresh idea I propose is to integrate Artificial Intelligence and real-world problem solving into education as core components.
+                                    </p>
+                                    <p class="font-Inter text-lg text-red-100 leading-relaxed" id="el-hvhfauwc">
+                                        Learn how proper guidance can bridge the gap between talent and opportunity, creating pathways to success that many never knew existed.
+                                    </p>
+                                </div>
+
+                               
+                            </div>
+
+                            <!-- Video Section -->
+                            <div class="relative mt-8" id="el-9ql1tvcw">
+                                <div class="relative bg-black rounded-2xl overflow-hidden shadow-2xl" id="el-qk94eink">
+                                    <video id="tedx-video" class="w-full h-80 object-cover" poster="https://images.unsplash.com/photo-1531104985437-603d6490e6d4?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3w2MzQ2fDB8MXxzZWFyY2h8MXx8c3BlYWtlciUyNTIwcHJlc2VudGluZyUyNTIwYXVkaXRvcml1bSUyNTIwYXVkaWVuY2VkJTI1MjBhdWRpZW5jZXxlbnwxfDB8fHwxNzQ5MTI5NTk3fDA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080"
+                                        controls preload="none">
+                                        <source src="https://coachmanish.com/wp-content/uploads/2025/09/tedx-pitch.mp4" type="video/mp4">
+                                        Your browser does not support the video tag.
+                                    </video>
+                                    <div class="absolute bottom-4 left-4 right-4" id="el-gggguudw"></div>
+                                        <div class="bg-black bg-opacity-70 rounded-lg p-3" id="el-vtr2u48a"></div>
+                                            <div class="font-Inter text-white text-sm font-semibold" id="el-554w5pwt">   </div>
+                                            <div class="font-Inter text-red-200 text-xs" id="el-83tyz9d9">   </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Decorative Elements -->
+                                <div class="absolute -top-6 -right-6 w-24 h-24 bg-white bg-opacity-20 rounded-full" id="el-ow3adk73"></div>
+                                <div class="absolute -bottom-6 -left-6 w-32 h-32 bg-white bg-opacity-10 rounded-full" id="el-p74hezfm"></div>
+                            </div>
+
+                            <!-- Stats Section: stacked vertically, add margin-top to move downwards -->
+                            <div class="mt-8 grid grid-cols-1 md:grid-cols-4 gap-0 text-center bg-white rounded-xl shadow-lg py-8" id="el-9t7typrv">
+                                <div class="space-y-2 py-4 border-b md:border-b-0 md:border-r border-gray-200 last:border-b-0" id="el-86h5lroo">
+                                    <div class="font-Inter text-3xl font-bold text-red-700" id="el-99oj77ek">2025</div>
+                                    <div class="font-Inter text-red-700 text-sm" id="el-jdkc1f3o">Nominated Year</div>
+                                </div>
+                                <div class="space-y-2 py-4 border-b md:border-b-0 md:border-r border-gray-200 last:border-b-0" id="el-wgsqavfv">
+                                    <div class="font-Inter text-3xl font-bold text-red-700" id="el-lhjk3qk1">19+</div>
+                                    <div class="font-Inter text-red-700 text-sm" id="el-u66emn1j">Years Experience</div>
+                                </div>
+                                <div class="space-y-2 py-4 border-b md:border-b-0 md:border-r border-gray-200 last:border-b-0" id="el-4ncbhukn">
+                                    <div class="font-Inter text-3xl font-bold text-red-700" id="el-12svazy4">10K+</div>
+                                    <div class="font-Inter text-red-700 text-sm" id="el-ra5e7qld">Students Impacted</div>
+                                </div>
+                                <div class="space-y-2 py-4" id="el-r84gknos">
+                                    <div class="font-Inter text-3xl font-bold text-red-700" id="el-lcuscqb4">50+</div>
+                                    <div class="font-Inter text-red-700 text-sm" id="el-tsjoocri">Speaking Events</div>
+                                </div>
+                            </div>
+
+
+            <div id="root">
+                <section id="contact" class="py-20 bg-white" style="scroll-margin-top: 96px;">
+                    <div class="container mx-auto px-4 sm:px-6 lg:px-8" id="el-ghs7dzq3">
+                        <div class="text-center mb-16" id="el-pak0egzm">
+                            <h2 class="font-Inter text-4xl font-bold text-gray-900 mb-4" id="el-3zlko9m6">Contact</h2>
+                            <p class="font-Inter text-xl text-gray-600 max-w-3xl mx-auto" id="el-xjonk38o">
+                                Ready to inspire your audience? Let's discuss how I can add value to your next event.
+                            </p>
+                        </div>
+
+                        <div class="grid lg:grid-cols-2 gap-12 items-start" id="el-7b4ck8fk">
+                            <!-- Contact Form -->
+                            <div class="bg-gray-50 rounded-2xl p-8" id="el-0uvz4dlq">
+                                <h3 class="font-Inter text-2xl font-bold text-gray-900 mb-6" id="el-7r5j1rcw">Invite Me to Speak</h3>
+
+                                <form id="contact-form" class="space-y-6" method="POST">
+                                    <div id="el-opaftobc">
+                                        <label for="name" class="font-Inter block text-sm font-medium text-gray-700 mb-2" id="el-ln6ljzum">Name *</label>
+                                        <input type="text" id="name" name="name" required class="font-Inter w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all duration-300" placeholder="Your full name">
+                                    </div>
+
+                                    <div id="el-4fu1o11s">
+                                        <label for="email" class="font-Inter block text-sm font-medium text-gray-700 mb-2" id="el-t7xdw11z">Email *</label>
+                                        <input type="email" id="email" name="email" required class="font-Inter w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all duration-300" placeholder="your.email@example.com">
+                                    </div>
+
+                                    <div id="el-jo782h1j">
+                                        <label for="organization" class="font-Inter block text-sm font-medium text-gray-700 mb-2" id="el-20iv2gu8">Organization *</label>
+                                        <input type="text" id="organization" name="organization" required class="font-Inter w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all duration-300" placeholder="Your organization name">
+                                    </div>
+
+                                    <div id="el-txnhwdaz">
+                                        <label for="message" class="font-Inter block text-sm font-medium text-gray-700 mb-2" id="el-irra8zcb">Message *</label>
+                                        <textarea id="message" name="message" rows="5" required class="font-Inter w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all duration-300 resize-none" placeholder="Tell me about your event, audience size, date, and how I can help..."></textarea>
+                                    </div>
+
+                                    <button type="submit" id="submit-btn" class="font-Inter w-full bg-blue-600 hover:bg-blue-700 text-white px-8 py-4 rounded-lg font-semibold transition-all duration-300 transform hover:scale-105 hover:shadow-lg">
+                                      📩 Send Invitation
+                                    </button>
+                                </form>
+
+                                <!-- Success Message -->
+                                <div id="success-message" class="hidden mt-6 p-4 bg-green-100 border border-green-300 rounded-lg">
+                                    <div class="flex items-center" id="el-muuss4k7">
+                                        <span class="text-green-600 text-xl mr-3" id="el-41161lj0">✓</span>
+                                        <div id="el-rbvw2k6r">
+                                            <p class="font-Inter text-green-800 font-semibold" id="el-r5emxejy">Message sent successfully!</p>
+                                            <p class="font-Inter text-green-700 text-sm" id="el-dtp56brj">I'll get back to you within 24 hours.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- Error Message -->
+                                <div id="error-message" class="hidden mt-6 p-4 bg-red-100 border border-red-300 rounded-lg">
+                                    <div class="flex items-center">
+                                        <span class="text-red-600 text-xl mr-3">!</span>
+                                        <div>
+                                            <p class="font-Inter text-red-800 font-semibold">Message could not be sent.</p>
+                                            <p class="font-Inter text-red-700 text-sm">Please try again or contact me at onlymanish@gmail.com.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Contact Information -->
+                            <div class="space-y-8" id="el-hzwmu33h">
+                                <div class="relative" id="el-y4fxmwka">
+                                    <img src="https://images.unsplash.com/photo-1528747045269-390fe33c19f2?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3w2MzQ2fDB8MXxzZWFyY2h8Mnx8Y29udGFjdCUyNTIwZm9ybSUyNTIwaW50ZXJmYWNlJTI1MjBtb2Rlcm4lMjUyMG1pbmltYWwlMjUyMGNsZWFufGVufDF8fHx8MTc0OTEyOTYzNHww&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080"
+                                        alt="Contact illustration" class="w-full h-64 object-cover rounded-2xl" loading="lazy" id="el-7rgy20h5">
+                                </div>
+
+                                <!-- Contact Details -->
+                                <div class="space-y-6" id="el-65z5ut7l">
+                                    <div class="flex items-start space-x-4 p-6 bg-gray-50 rounded-xl" id="el-nuw0ek1c">
+                                        <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center flex-shrink-0" id="el-a2nw9qkx">
+                                            <span class="text-blue-600 text-xl" id="el-5zq7aeoj">📧</span>
+                                        </div>
+                                        <div id="el-jtwsiomq">
+                                            <h4 class="font-Inter text-lg font-semibold text-gray-900 mb-1" id="el-q8u64asy">Email</h4>
+                                            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=onlymanish@gmail.com" target="_blank" rel="noopener noreferrer" class="font-Inter text-blue-600 hover:underline" id="el-237pl5kg">
+                                                onlymanish@gmail.com
+                                            </a>
+                                        </div>
+                                    </div>
+
+                                    <div class="flex items-start space-x-4 p-6 bg-gray-50 rounded-xl" id="el-b8c5ff00">
+                                        <div class="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center flex-shrink-0" id="el-c114sgfg">
+                                            <span class="text-green-600 text-xl" id="el-r1ikdw8e">💬</span>
+                                        </div>
+                                        <div id="el-myx064u6">
+                                            <h4 class="font-Inter text-lg font-semibold text-gray-900 mb-1" id="el-rwqh6gs5">WhatsApp</h4>
+                                            <p class="font-Inter text-gray-600" id="el-phwlow9h">Quick response for urgent inquiries</p>
+                                            <a href="https://wa.me/918970007777" target="_blank" rel="noopener noreferrer" class="font-Inter text-green-600 hover:text-green-700 font-medium mt-1 transition-colors duration-300" id="el-7xpea698">
+                                                Send WhatsApp Message
+                                            </a>
+                                        </div>
+                                    </div>
+
+                                    <div class="flex items-start space-x-4 p-6 bg-gray-50 rounded-xl" id="el-8h8bwjnm">
+                                        <div class="w-12 h-12 bg-purple-100 rounded-full flex items-center justify-center flex-shrink-0" id="el-vakux9gi">
+                                            <span class="text-purple-600 text-xl" id="el-bj86hjul">🌐</span>
+                                        </div>
+                                        <div id="el-ytgnbfv0">
+                                            <h4 class="font-Inter text-lg font-semibold text-gray-900 mb-1" id="el-mi77hw6c">Website</h4>
+                                            <a href="https://coachmanish.com" target="_blank" rel="noopener noreferrer" class="font-Inter text-blue-600 hover:underline" id="el-ulq6qjlo">coachmanish.com</a>
+                                        </div>
+                                    </div>
+                                </div>
+
+                            
+                            </div>
+                        </div>
+                    </div>
+
+                    <script>
+                        document.addEventListener('DOMContentLoaded', function() {
+                            const form = document.getElementById('contact-form');
+                            const submitBtn = document.getElementById('submit-btn');
+                            const successMessage = document.getElementById('success-message');
+
+                            form.addEventListener('submit', function(e) {
+                                e.preventDefault();
+
+                                // Get form data
+                                const formData = new FormData(form);
+                                const name = formData.get('name');
+                                const email = formData.get('email');
+                                const organization = formData.get('organization');
+                                const message = formData.get('message');
+
+                                // Validate required fields
+                                if (!name || !email || !organization || !message) {
+                                    alert('Please fill in all required fields.');
+                                    return;
+                                }
+
+                                // Show loading state
+                                const originalText = submitBtn.innerHTML;
+                                submitBtn.innerHTML = '📤 Sending...';
+                                submitBtn.disabled = true;
+
+                                // Simulate form submission
+                                setTimeout(() => {
+                                    // Hide form and show success message
+                                    form.style.display = 'none';
+                                    successMessage.classList.remove('hidden');
+                                    successMessage.classList.add('animate-pulse');
+
+                                    // Reset button after showing success
+                                    setTimeout(() => {
+                                        successMessage.classList.remove('animate-pulse');
+
+                                        // Reset form after 3 seconds
+                                        setTimeout(() => {
+                                            form.style.display = 'block';
+                                            successMessage.classList.add('hidden');
+                                            form.reset();
+                                            submitBtn.innerHTML = originalText;
+                                            submitBtn.disabled = false;
+                                        }, 3000);
+                                    }, 1000);
+                                }, 2000);
+                            });
+
+                            // Form field animations
+                            const inputs = form.querySelectorAll('input, textarea');
+                            inputs.forEach(input => {
+                                input.addEventListener('focus', function() {
+                                    this.parentElement.classList.add('transform', 'scale-105');
+                                });
+
+                                input.addEventListener('blur', function() {
+                                    this.parentElement.classList.remove('transform', 'scale-105');
+                                });
+                            });
+                        });
+                    </script>
+                </section>
+            </div>
+            
+            <!-- Testimonials Section -->
+            <div class="bg-white rounded-2xl p-8 shadow-lg" id="el-ckfmd60h">
+                <h3 class="font-Inter text-2xl font-bold text-gray-900 text-center mb-8" id="el-rmgbomar">What People Say</h3>
+
+                <div id="testimonial-carousel" class="relative overflow-hidden">
+                    <div class="flex transition-transform duration-500 ease-in-out" id="testimonial-slider" style="transform: translateX(0%);">
+                        <!-- Testimonial 1 -->
+                        <div class="w-full flex-shrink-0 px-4" id="el-zbo9pzmc">
+                            <div class="text-center max-w-4xl mx-auto" id="el-2h5zruqv">
+                                <div class="flex items-center justify-center mb-6" id="el-kc5rij1z">
+                                    <img src="https://images.unsplash.com/photo-1554774853-719586f82d77?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3w2MzQ2fDB8MXxzZWFyY2h8N3x8cHJvZmVzc2lvbmFsJTI1MjBzcGVha2VyJTI1MjBzdGFnZSUyNTIwY29ycG9yYXRlJTI1MjBicmlnaHR8ZW58MXx8fHwxNzQ5MTI5Njc5fDA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080"
+                                        alt="Student testimonial" class="w-16 h-16 rounded-full object-cover" loading="lazy" id="el-jpj5cpr7">
+                                </div>
+                                <blockquote class="font-Inter text-xl text-gray-700 italic mb-6" id="el-9qi5t8qb">
+                                    "Manish sir's guidance completely changed my perspective on tech careers. His practical advice helped me land my dream job in a top tech company."
+                                </blockquote>
+                                <div class="font-Inter text-gray-900 font-semibold" id="el-3l760lz9">Priya Sharma</div>
+                                <div class="font-Inter text-gray-600 text-sm" id="el-031sbvbk">Software Engineer, Bangalore</div>
+                            </div>
+                        </div>
+
+                        <!-- Testimonial 2 -->
+                        <div class="w-full flex-shrink-0 px-4" id="el-c83gka7z">
+                            <div class="text-center max-w-4xl mx-auto" id="el-fklgom5a">
+                                <div class="flex items-center justify-center mb-6" id="el-8629n419">
+                                    <img src="https://images.unsplash.com/photo-1521790361543-f645cf042ec4?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3w2MzQ2fDB8MXxzZWFyY2h8OHx8cHJvZmVzc2lvbmFsJTI1MjBzcGVha2VyJTI1MjBzdGFnZSUyNTIwY29ycG9yYXRlJTI1MjBicmlnaHR8ZW58MXx8fHwxNzQ5MTI5Njc5fDA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080"
+                                        alt="Parent testimonial" class="w-16 h-16 rounded-full object-cover" loading="lazy" id="el-4x1m30pe">
+                                </div>
+                                <blockquote class="font-Inter text-xl text-gray-700 italic mb-6" id="el-6adpqxxh">
+                                    "As a parent from a small town, I was worried about my son's career choices. Manish's session gave us clarity and confidence about the tech industry."
+                                </blockquote>
+                                <div class="font-Inter text-gray-900 font-semibold" id="el-2amt7m2x">Rajesh Kumar</div>
+                                <div class="font-Inter text-gray-600 text-sm" id="el-3laa7ju6">Parent, Indore</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Testimonial Navigation -->
+                    <div class="flex justify-center mt-8 space-x-2" id="el-dda3khpq">
+                        <button class="w-3 h-3 rounded-full testimonial-dot active bg-blue-600" data-slide="0" id="el-n1e9qbwd"></button>
+                        <button class="w-3 h-3 rounded-full testimonial-dot bg-gray-300" data-slide="1" id="el-pjckanet"></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <div id="root">
+        <footer id="footer" class="bg-gray-900 text-white py-16">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8" id="el-dv42pmw6">
+                <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12" id="el-70ganxii">
+                    <!-- Brand Section -->
+                    <div class="lg:col-span-2" id="el-qwh3fjd1">
+                        <h3 class="font-Inter text-2xl font-bold mb-4" id="el-t0aqxj86">Manish Jain</h3>
+                        <p class="font-Inter text-gray-300 mb-6 max-w-md" id="el-6rtig65v">
+                            Empowering Tier-2 students to build bold tech careers through expert guidance and inspiring talks.
+                        </p>
+                        <div class="flex space-x-4" id="el-o8dmuf5a">
+                            <a href="https://www.linkedin.com/in/coachmanish" target="_blank" rel="noopener noreferrer" class="w-10 h-10 bg-blue-600 hover:bg-blue-700 rounded-full flex items-center justify-center transition-colors duration-300" aria-label="LinkedIn" id="el-5b2w1w6w">
+                                <i class="fab fa-linkedin-in text-white text-xl" aria-hidden="true"></i>
+                                <span class="sr-only">LinkedIn</span>
+                            </a>
+            <a href="https://www.instagram.com/coachmanish?utm_source=ig_web_button_share_sheet&igsh=cXRsZWp1NW8ycjlw" target="_blank" rel="noopener noreferrer" class="w-10 h-10 bg-pink-600 hover:bg-pink-700 rounded-full flex items-center justify-center transition-colors duration-300" aria-label="Instagram" id="el-1m7xqo9k">
+              <i class="fab fa-instagram text-white text-xl" aria-hidden="true"></i>
+              <span class="sr-only">Instagram</span>
+            </a>
+            <a href="https://youtube.com/@coachmanishjain?si=KP9A2N_xPDVIXhQh" target="_blank" rel="noopener noreferrer" class="w-10 h-10 bg-red-600 hover:bg-red-700 rounded-full flex items-center justify-center transition-colors duration-300" aria-label="YouTube" id="el-zt80io18">
+              <i class="fab fa-youtube text-white text-xl" aria-hidden="true"></i>
+              <span class="sr-only">YouTube</span>
+            </a>
+                        </div>
+                    </div>
+
+                    <!-- Quick Links -->
+                    <div id="el-laqsqhps">
+                        <h4 class="font-Inter text-lg font-semibold mb-4" id="el-chuxgr8t">Quick Links</h4>
+                        <ul class="space-y-3" id="el-kkj3j038">
+                            <nav class="flex items-center space-x-4" id="el-6dahcbw1"><a href="#" class="text-gray-500 hover:text-gray-700 px-3 py-2 text-sm" id="el-5mqe6lkr">About Me</a><a href="#" class="text-gray-500 hover:text-gray-700 px-3 py-2 text-sm" id="el-bifl88f2">Speaking Highlights</a>
+                                <a
+                                    href="#" class="text-gray-500 hover:text-gray-700 px-3 py-2 text-sm" id="el-7hswfs0f">Awards</a><a href="#" class="text-gray-500 hover:text-gray-700 px-3 py-2 text-sm" id="el-so8ezdbm">TEDx Talk</a><a href="#" class="text-gray-500 hover:text-gray-700 px-3 py-2 text-sm" id="el-gqnd7szr">Contact</a>
+                                    <a
+                                        href="#" class="text-gray-500 hover:text-gray-700 px-3 py-2 text-sm" id="el-a5k7jjdu">Skymount Job</a>
+                            </nav>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Bottom Section -->
+                <div class="border-t border-gray-700 pt-8" id="el-prcw4se0">
+                    <div class="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0" id="el-m3ruxyxk">
+                        <div class="font-Inter text-gray-400 text-sm" id="el-ghop2yjn">
+                            © 2025 Manish Jain. All rights reserved.
+                        </div>
+                        <div class="flex space-x-6" id="el-mewxs7gw">
+                            <a href="#" class="font-Inter text-gray-400 hover:text-white text-sm transition-colors duration-300" id="el-6ibbnodc">Privacy Policy</a>
+                            <a href="#" class="font-Inter text-gray-400 hover:text-white text-sm transition-colors duration-300" id="el-2rfrh7ou">Terms of Service</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Back to Top Button -->
+            <button id="back-to-top" class="fixed bottom-8 right-8 w-12 h-12 bg-blue-600 hover:bg-blue-700 text-white rounded-full shadow-lg transition-all duration-300 transform hover:scale-110 opacity-0 invisible" aria-label="Back to top">
+      <span class="text-xl" id="el-78pd39g7">↑</span>
+    </button>
+
+            <script>
+                document.addEventListener('DOMContentLoaded', function() {
+                    const backToTopBtn = document.getElementById('back-to-top');
+
+                    // Show/hide back to top button
+                    window.addEventListener('scroll', function() {
+                        if (window.pageYOffset > 300) {
+                            backToTopBtn.classList.remove('opacity-0', 'invisible');
+                            backToTopBtn.classList.add('opacity-100', 'visible');
+                        } else {
+                            backToTopBtn.classList.add('opacity-0', 'invisible');
+                            backToTopBtn.classList.remove('opacity-100', 'visible');
+                        }
+                    });
+
+                    // Smooth scroll to top
+                    backToTopBtn.addEventListener('click', function() {
+                        window.scrollTo({
+                            top: 0,
+                            behavior: 'smooth'
+                        });
+                    });
+
+                    // Remove JS-driven anchor scrolling; rely on CSS native smooth scroll
+                });
+            </script>
+        </footer>
+    </div>
+
+    <!-- Core functionality scripts -->
+    <script>
+        // Initialize interactive elements
+        document.addEventListener('DOMContentLoaded', function() {
+            // Add interactive behaviors
+            const interactiveElements = document.querySelectorAll('.interactive-element');
+            interactiveElements.forEach(element => {
+                element.addEventListener('mouseenter', () => {
+                    element.classList.add('hover');
+                });
+                element.addEventListener('mouseleave', () => {
+                    element.classList.remove('hover');
+                });
+            });
+
+            // Initialize any dynamic content
+            const dynamicContent = document.querySelectorAll('[data-dynamic]');
+            dynamicContent.forEach(content => {
+                // Add fade-in animation
+                content.classList.add('fade-in');
+            });
+        });
+
+        // Handle navigation
+        function handleNavigation(event) {
+            const link = event.currentTarget;
+            if (link.hasAttribute('data-nav')) {
+                event.preventDefault();
+                const target = link.getAttribute('data-nav');
+                document.querySelector(target).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            }
+        }
+
+        // Initialize navigation
+        document.querySelectorAll('[data-nav]').forEach(link => {
+            link.addEventListener('click', handleNavigation);
+        });
+    </script>
+
+    <!-- Body Scripts -->
+    <script id="body-scripts">
+        // This script tag will be replaced with actual scripts.body content
+        if (window.scripts && window.scripts.body) {
+            document.getElementById('body-scripts').outerHTML = window.scripts.body;
+        }
+    </script>
+    <style>
+        html { scroll-behavior: smooth; }
+    </style>
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script>
+        (function(){
+            emailjs.init({ publicKey: '4pQiM0B_bKBunZbHy' });
+        })();
+        document.addEventListener('DOMContentLoaded', function () {
+            const form = document.getElementById('contact-form');
+            const successMessage = document.getElementById('success-message');
+            const errorMessage = document.getElementById('error-message');
+            const submitBtn = document.getElementById('submit-btn');
+
+            if (!form) return;
+
+            form.addEventListener('submit', async function (event) {
+                event.preventDefault();
+
+                if (submitBtn) {
+                    submitBtn.disabled = true;
+                    submitBtn.textContent = 'Sending...';
+                }
+
+                try {
+                    const formData = new FormData(form);
+                    const params = {
+                        name: formData.get('name'),
+                        email: formData.get('email'),
+                        organization: formData.get('organization'),
+                        message: formData.get('message'),
+                        to_email: 'onlymanish@gmail.com'
+                    };
+
+                    await emailjs.send('service_8mrtpik', 'template_2aw9ot8', params);
+
+                    if (successMessage) {
+                        successMessage.classList.remove('hidden');
+                    }
+                    if (errorMessage) {
+                        errorMessage.classList.add('hidden');
+                    }
+                    form.reset();
+                } catch (error) {
+                    console.error('EmailJS error', error);
+                    if (errorMessage) {
+                        errorMessage.classList.remove('hidden');
+                    } else {
+                        alert('There was a problem sending your message. Please try again.');
+                    }
+                } finally {
+                    if (submitBtn) {
+                        submitBtn.disabled = false;
+                        submitBtn.textContent = '📩 Send Invitation';
+                    }
+                }
+            });
+        });
+    </script>
+    <script>
+        // Minimal scroll system: native smooth scroll + dynamic scroll padding
+        (function() {
+            function setScrollPadding() {
+                const header = document.querySelector('header');
+                const height = header ? Math.round(header.getBoundingClientRect().height) : 0;
+                document.documentElement.style.scrollPaddingTop = (height + 8) + 'px';
+            }
+            window.addEventListener('resize', setScrollPadding);
+            document.addEventListener('DOMContentLoaded', setScrollPadding);
+        })();
+    </script>
+</body>
+
+</html>
